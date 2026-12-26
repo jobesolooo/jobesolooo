@@ -1,54 +1,58 @@
-## Ayub Abdiaziz
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/now-night.jpg">
+  <img alt="Amsterdam drawn in blue ink" src="art/now.jpg" width="100%">
+</picture>
 
-**Full-stack developer in Amsterdam.** Co-founder and lead developer at [Atlas Digital Studio](https://atlasdigitalstudio.nl) — a two-person studio that hand-builds and maintains websites for local businesses.
+# Jobe Solo
 
-I work in Next.js, TypeScript and React. I care more about sites that load fast and turn visitors into customers than about clever abstractions.
+**I design, build and look after websites for Amsterdam businesses. One man, start to finish.**
 
----
+*The best, regardless.*
 
-### Live work
-
-#### [The Delivery People](https://thedeliverypeople.nl)
-Same-day moving and courier service, Amsterdam.
-
-An interactive "delivery docket" estimator turns item size, distance, floor count and extras into a fixed quote client-side, so a customer gets a real number before they type a message. Four-zone service-area pricing, separate consumer and B2B conversion tracks, and full bilingual EN/NL across copy, forms and FAQ.
-
-`Next.js` `TypeScript` `Tailwind CSS` `i18n EN/NL` `Pricing logic`
-
-#### [Shog Fuel](https://shogfuel.com)
-Free run club and halal performance brand.
-
-"The Ledger" is a data-driven schedule tracker showing runs completed against runs scheduled for the year, surfacing the next session with one-tap RSVP. Dual Discord and email sign-up, a structured journal built for weekly publishing, and one design system running two distinct visual modes.
-
-`Next.js` `React` `Design system` `Content system`
-
-#### [Atlas Digital Studio](https://atlasdigitalstudio.nl)
-The studio's own site. Case-study system, multi-tier service architecture, and a recurring-revenue retainer model.
-
-`Next.js` `TypeScript` `Tailwind CSS`
+[jobesolo.com](https://jobesolo.com) · [hello@jobesolo.com](mailto:hello@jobesolo.com) · [WhatsApp +31 6 87 91 55 44](https://wa.me/31687915544) · [LinkedIn](https://www.linkedin.com/in/ayub-abdiaziz-932ab3426/) · [Instagram](https://www.instagram.com/jobesolooo/)
 
 ---
 
-### About the repositories here
+Nobody handed me a title, so I let my work become my name.
 
-Client projects are built under agreement and stay private, so they are not published on this account. The live sites above are the work — open them and click through.
+I build websites, online shops, and the systems that run behind them. I design them, write the code and put them live. When your customer finds you at midnight, on the other side of the world, your door is open.
 
-Public repositories here are my own projects and experiments.
+Bring it to me. I will build it a home, and look after it as if it were my own. You will find one man here, and he writes back.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/end-canal-night.jpg">
+  <img alt="Canal houses with boats in front" src="art/end-canal.jpg" width="100%">
+</picture>
 
-### Stack
+## Four services, one man
 
-- **Languages** — TypeScript, JavaScript, Python, SQL, HTML, CSS
-- **Frontend** — Next.js, React, Tailwind CSS, responsive and mobile-first
-- **Backend** — Node.js, Express, PostgreSQL, REST APIs
-- **Practice** — Git, performance optimisation, technical SEO, hosting and maintenance
-- **Certified** — HarvardX CS50x, CS50P, CS50SQL
+| Service | What it does |
+| --- | --- |
+| **Sites** | Get found. A website that shows who you are and brings people in. |
+| **Shops** | Get paid. An online shop, and everything that helps it sell. |
+| **Systems** | Get organised. The work behind your site, done for you. |
+| **Care** | Stay open. I keep it online, safe and up to date. |
 
-- ---
+## Latest work
 
-### Contact
+**[OOLU Clothing](https://jobesolo.com/work/oolu)**, a live online shop and command center, built from the first line to the last.
 
-[atlasdigitalstudio.nl](https://atlasdigitalstudio.nl) · [LinkedIn](https://www.linkedin.com/in/ayub-abdiaziz-932ab3426) · jobesolooo@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/gate-night.jpg">
+  <img alt="A shut gate in a garden wall" src="art/gate.jpg" width="100%">
+</picture>
 
-Based in Amsterdam. Working in English, Dutch and Arabic.
+## Why the code is not here
+
+The work is private. Do not take my word for it: open what is live, and judge me only by what I finish.
+
+## Tools
+
+TypeScript, JavaScript, Python and SQL. Next.js, React and Node.js. PostgreSQL. Certified: HarvardX CS50x, CS50P and CS50SQL.
+
+Based in Amsterdam. I work in English, Dutch and Arabic.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/end-line-night.jpg">
+  <img alt="A washing line beside a small house" src="art/end-line.jpg" width="100%">
+</picture>
