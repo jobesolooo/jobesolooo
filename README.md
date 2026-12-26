@@ -5,7 +5,7 @@
 
 # Jobe Solo
 
-**I design, build and look after websites and custom software for Amsterdam businesses. One man, start to finish.**
+**I design, build and look after websites and custom software for businesses worldwide, from Amsterdam. One man, start to finish.**
 
 *The best, regardless.*
 
