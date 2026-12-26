@@ -24,7 +24,7 @@ Bring it to me. I will build it a home, and look after it as if it were my own. 
   <img alt="Canal houses with boats in front" src="art/end-canal.jpg" width="100%">
 </picture>
 
-## Four services, one man
+## Five services, one man
 
 | Service | What it does |
 | --- | --- |
@@ -32,6 +32,7 @@ Bring it to me. I will build it a home, and look after it as if it were my own. 
 | **Shops** | Get paid. An online shop, and everything that helps it sell. |
 | **Systems** | Get organised. Custom software, built around the way you work. |
 | **Care** | Stay open. I keep it online, safe and up to date. |
+| **Apps** | Get it built. Web, mobile and desktop apps, data and automation. |
 
 ## Latest work
 
