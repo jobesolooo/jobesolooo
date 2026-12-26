@@ -5,7 +5,7 @@
 
 # Jobe Solo
 
-**I design, build and look after websites for Amsterdam businesses. One man, start to finish.**
+**I design, build and look after websites and custom software for Amsterdam businesses. One man, start to finish.**
 
 *The best, regardless.*
 
@@ -15,7 +15,7 @@
 
 Nobody handed me a title, so I let my work become my name.
 
-I build websites, online shops, and the systems that run behind them. I design them, write the code and put them live. When your customer finds you at midnight, on the other side of the world, your door is open.
+I build websites, online shops and custom software of every kind. I design them, write the code and put them live. When your customer finds you at midnight, on the other side of the world, your door is open.
 
 Bring it to me. I will build it a home, and look after it as if it were my own. You will find one man here, and he writes back.
 
@@ -30,7 +30,7 @@ Bring it to me. I will build it a home, and look after it as if it were my own. 
 | --- | --- |
 | **Sites** | Get found. A website that shows who you are and brings people in. |
 | **Shops** | Get paid. An online shop, and everything that helps it sell. |
-| **Systems** | Get organised. The work behind your site, done for you. |
+| **Systems** | Get organised. Custom software, built around the way you work. |
 | **Care** | Stay open. I keep it online, safe and up to date. |
 
 ## Latest work
